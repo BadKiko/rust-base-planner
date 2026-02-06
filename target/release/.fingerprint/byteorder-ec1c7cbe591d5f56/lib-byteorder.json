@@ -1,0 +1,1 @@
+{"rustc":12047664292709028906,"features":"[\"default\", \"std\"]","target":18335588937564793828,"profile":1253780647126913658,"path":9512383062787822442,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/byteorder-ec1c7cbe591d5f56/dep-lib-byteorder"}}],"rustflags":[],"metadata":5398730104718078656,"config":2202906307356721367,"compile_kind":0}

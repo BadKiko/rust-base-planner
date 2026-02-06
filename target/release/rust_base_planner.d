@@ -1,0 +1,1 @@
+/home/kiko/PetWork/Evently/target/release/rust_base_planner: /home/kiko/PetWork/Evently/src/app.rs /home/kiko/PetWork/Evently/src/building.rs /home/kiko/PetWork/Evently/src/camera.rs /home/kiko/PetWork/Evently/src/main.rs /home/kiko/PetWork/Evently/src/render.rs /home/kiko/PetWork/Evently/src/types.rs

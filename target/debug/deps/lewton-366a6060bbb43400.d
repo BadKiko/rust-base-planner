@@ -1,0 +1,13 @@
+/home/kiko/PetWork/Evently/target/debug/deps/liblewton-366a6060bbb43400.rmeta: /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/lib.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/header.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/header_cached.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/huffman_tree.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/imdct.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/audio.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/bitpacking.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/inside_ogg.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/samples.rs
+
+/home/kiko/PetWork/Evently/target/debug/deps/lewton-366a6060bbb43400.d: /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/lib.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/header.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/header_cached.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/huffman_tree.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/imdct.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/audio.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/bitpacking.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/inside_ogg.rs /home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/samples.rs
+
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/lib.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/header.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/header_cached.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/huffman_tree.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/imdct.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/audio.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/bitpacking.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/inside_ogg.rs:
+/home/kiko/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lewton-0.9.4/src/samples.rs:

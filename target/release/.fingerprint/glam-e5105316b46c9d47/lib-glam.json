@@ -1,0 +1,1 @@
+{"rustc":12047664292709028906,"features":"[\"default\", \"scalar-math\", \"std\"]","target":10373573838773885765,"profile":15729248274922794110,"path":17732619843272277200,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/glam-e5105316b46c9d47/dep-lib-glam"}}],"rustflags":[],"metadata":4763942199903081431,"config":2202906307356721367,"compile_kind":0}
